@@ -36,3 +36,78 @@
     transform: rotate(360deg);
   }
 }
+/* General App Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #80deea);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.app h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #00796b;
+}
+
+/* StepsTracker */
+.steps-tracker {
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 10px;
+  background: #e0f2f1;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #004d40;
+}
+
+/* CaloriesBurned */
+.calories {
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 10px;
+  background: #ffe0b2;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #e65100;
+}
+
+/* ProgressBar */
+.progress-container {
+  margin: 20px 0;
+}
+
+.progress-label {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #00796b;
+}
+
+.progress-bar {
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #26a69a, #66bb6a);
+  height: 100%;
+  width: 0%; /* updated inline */
+  transition: width 0.5s ease;
+}
